@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>網站主目錄</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "微軟正黑體", sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            height: 100vh;
+        }
+        .sidebar {
+            width: 250px;
+            background: #fff;
+            border-right: 1px solid #ddd;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+            overflow-y: auto;
+        }
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        h1 {
+            font-size: 22px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+        .student-id {
+            font-size: 16px;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 20px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin: 8px 0;
+        }
+        a {
+            display: block;
+            text-decoration: none;
+            color: #3498db;
+            font-size: 16px;
+            padding: 10px;
+            background-color: #f1f8ff;
+            border-radius: 4px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        a:hover {
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h1>網站主目錄</h1>
+        <div class="student-id">學號：A123456789</div>
+        <p style="font-size: 14px; color: #666;">請選擇您要瀏覽的項目：</p>
+
+        <nav>
+            <ul>
+                <li><a href="1/index.html" target="content-frame">進入目錄 1</a></li>
+                <li><a href="2/index.html" target="content-frame">進入目錄 2</a></li>
+                <li><a href="3/index.html" target="content-frame">進入目錄 3</a></li>
+                <li><a href="4/index.html" target="content-frame">進入目錄 4</a></li>
+                <li><a href="5/index.html" target="content-frame">進入目錄 5</a></li>
+                <li><a href="6/index.html" target="content-frame">進入目錄 6</a></li>
+                <li><a href="7/inedx.html" target="content-frame">進入目錄 7</a></li>
+                <li><a href="8/index.html" target="content-frame">進入目錄 8</a></li>
+                <li><a href="9/index.html" target="content-frame">進入目錄 9</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <!-- iframe 會用來顯示選單點擊的網頁，預設載入目錄 1 -->
+        <iframe name="content-frame" src="1/index.html" title="內容顯示區"></iframe>
+    </div>
+
+</body>
+</html>
